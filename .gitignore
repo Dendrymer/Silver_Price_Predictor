@@ -24,14 +24,15 @@ Thumbs.db
 
 # ===== ML / Data artifacts =====
 model/
-*.pkl
-*model_report.txt
+.pkl
+model_report.txt
+.py
 
 
 data/
 
 # data/*
-# !data/silver_prices_ready.csv
+!data/silver_prices_ready.csv
 
 
 # ===== Tests cache =====
