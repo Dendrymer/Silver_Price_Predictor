@@ -1,6 +1,6 @@
-# ===== Python =====
+# ===== Python cache =====
 __pycache__/
-*.py[cod]
+*.pyc
 *$py.class
 
 # ===== Virtual environment =====
@@ -22,26 +22,23 @@ Thumbs.db
 # ===== Jupyter =====
 .ipynb_checkpoints/
 
-# ===== ML / Data artifacts =====
-model/
-.pkl
-model_report.txt
-.py
-
-
-data/
-
-# data/*
+# ===== DATA =====
+data/*
 !data/silver_prices_ready.csv
 
+# ===== MODEL (ALLOW) =====
+!model/
+!model/**/*.py
+!model/*.pkl
+!model/*.txt
 
-# ===== Tests cache =====
+# ===== Tests =====
 .pytest_cache/
 
-# ===== Build / packaging =====
+# ===== Build =====
 build/
 dist/
 *.egg-info/
 
-# ===== Uvicorn / FastAPI =====
+# ===== Server =====
 uvicorn/

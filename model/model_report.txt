@@ -1,0 +1,7 @@
+=== Random Forest Model Report ===
+n_estimators: 300
+max_depth: 50
+MAE: 0.36886152379686543
+R2: 0.9932167221978805
+
+Model saved as model.pkl
